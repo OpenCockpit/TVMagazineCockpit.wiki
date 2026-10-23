@@ -15,7 +15,6 @@
 |---|---|
 | `enigma2-plugin-skincomponents-componentscockpit` | Skin components |
 | `enigma2-plugin-systemplugins-covercockpit` | Cockpit family dependency |
-| `enigma2-plugin-systemskins-fontcockpit` | Fonts |
 
 Install it and **restart Enigma2**.
 
