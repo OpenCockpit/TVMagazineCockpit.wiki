@@ -2,24 +2,7 @@
 
 ## The screen
 
-```
-+-----------------------------------------------------------------------------------+
-| Data source - Bouquet: Favourites, Page: 1/4, Services: 22        < Wed, 21. Oct 2026 > |
-+------------+------------+------------+------------+------------+-------------------+
-| [picon]    | [picon]    | ...                                                      |  prime time
-| [picture]  | [picture]  |                                                          |  (20:15)
-| ARD        | ZDF        |                                                          |
-| 20:15 Tatort | 20:15 ...|                                                          |
-+------------+------------+------------+------------+------------+-------------------+
-| 19:30 Tagesschau | 19:00 heute | ...                                                |
-| 20:15 [NEU] Tatort | 19:25 ...                                                      |  programmes
-|       Der Pott  (highlighted)                                                        |  (5 per column)
-| 21:45 Tagesthemen | ...                                                              |
-| 22:15 ...                                                                            |
-+--------------------------------------------------------------------------------------+
-| More ...       20:15         22:00         Now                       Menu    Info    |
-+--------------------------------------------------------------------------------------+
-```
+![Screenshot](pic1.jpg)
 
 - **Title bar:** the data source, the bouquet, the page number (`Page: 1/4`) and the number of channels (`Services`). While
   data is loading it says *Loading...*; if nothing is available for the page, *No event data available*.
@@ -100,3 +83,7 @@ Press **0** to reload the view.
 - **RED** (*More ...*) opens a menu to [zap, add a timer or search](Actions).
 - **MENU** opens the [settings](Settings).
 - **EXIT** closes the plugin.
+
+## More-Actions
+
+![Screenshot](pic2.jpg)
