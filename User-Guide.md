@@ -84,6 +84,10 @@ Press **0** to reload the view.
 - **MENU** opens the [settings](Settings).
 - **EXIT** closes the plugin.
 
-## More-Actions
+## Info
 
 ![Screenshot](pic2.jpg)
+
+## More-Actions
+
+![Screenshot](pic3.jpg)
