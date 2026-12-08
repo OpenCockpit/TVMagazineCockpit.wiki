@@ -100,16 +100,18 @@ Network access happens only in worker threads (`deferToThread`), never in the sc
 
 ## The skin
 
-Source files are YAML parts compiled to `skin/default/skin.xml`:
+Source files are ZAML parts compiled to `skin/default/skin.xml` (see [SkinMosaic](https://github.com/OpenCockpit/SkinMosaic/wiki)):
 
 | Part | Content |
 |---|---|
-| `screen_TVMagazineCockpit.ymlinc` | The 1920 x 1080 main screen: title bar, `day_selector`, six prime-time cells, six `Listbox` widgets of 320 x 750 at y = 275, footer. A `.zmlinc` variant of the same screen generates the six repeats with a `for` loop |
-| `screenpart_PrimeCell.ymlinc` | One prime-time cell: picon, picture, channel, time, title |
-| `screenpart_EventCell.ymlinc` | The `TemplatedMultiContent` for one list cell (150 high): start time, NEU badge, title, subtitle, year |
-| `screen_EventDetails.ymlinc` | The details screen, 1800 x 930 |
+| `skin.zml` | The skin: it includes the shared definitions and the screens |
+| `screen_TVMagazineCockpit.zmlinc` | The main screen: the full-size frame with `screenpart_TVMagazineCockpitBody` as its body, and the day selector in the header (`screenpart_TVMagazineCockpitOverlayBody`) |
+| `screenpart_TVMagazineCockpitBody.zmlinc` | The body, a table of two rows with six equal columns each: the six prime-time cells, and under them six `Listbox` widgets, one per channel. A `for` loop makes the six repeats |
+| `screenpart_PrimeCell.zmlinc` | One prime-time cell: picon, picture, channel, time, title |
+| `screenpart_EventCell.zmlinc` | The `TemplatedMultiContent` for one list cell (140 high): start time, NEU badge, title, subtitle, year |
+| `screen_EventDetails.zmlinc`, `screenpart_EventDetailsBody.zmlinc` | The details screen and its body |
 
-Font names in a cell's `fields` must also appear in the cell's `fonts:` list, otherwise `yml2xml` stops with a `KeyError`.
+Font names in a cell's `fields` must also appear in the cell's `fonts:` list, otherwise the compiler stops with a `KeyError`.
 
 ## Packaging and translations
 
